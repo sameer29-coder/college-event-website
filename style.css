@@ -1,0 +1,670 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  color: #333;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+  background-color: #fff;
+}
+
+
+/* === Modern Youthopia 2025 Neon Gradient Theme === */
+body {
+  background: radial-gradient(circle at top left, #1a0029, #000);
+  color: #fff;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  position: fixed;
+  width: 100%;
+  background: rgba(20, 0, 40, 0.8);
+  color: #fff;
+  z-index: 1000;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 2px 10px rgba(255, 0, 120, 0.3);
+}
+nav .logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  background: linear-gradient(45deg, #ff00cc, #ff8800);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+nav ul li a {
+  color: #fff;
+  transition: 0.3s;
+}
+nav ul li a:hover {
+  color: #ff00cc;
+}
+
+/* === Hero Section with Video Background === */
+#hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+}
+
+#heroVideo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+  filter: brightness(60%) saturate(120%);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  animation: fadeIn 2s ease;
+}
+
+.hero-content h1 {
+  font-size: 4rem;
+  letter-spacing: 2px;
+  background: linear-gradient(45deg, #ff00cc, #ff8800);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 30px rgba(255, 0, 150, 0.6);
+}
+
+.hero-content p {
+  font-size: 1.5rem;
+  margin-top: 10px;
+  color: #eee;
+}
+/* Hero Section with entry animation */
+#hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+}
+
+#hero-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+  filter: brightness(60%) contrast(1.2);
+} 
+
+
+/* Gradient overlay */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at center, rgba(255,0,200,0.2), rgba(0,0,0,0.8));
+  z-index: 1;
+}
+
+/* Hero content animation */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  opacity: 0;
+  transform: translateY(50px);
+  animation: heroFadeIn 1.5s ease-out forwards;
+  animation-delay: 0.8s;
+}
+
+/* Animated title glow */
+.animate-text {
+  font-size: 4rem;
+  letter-spacing: 2px;
+  background: linear-gradient(90deg, #ff00cc, #ff8800, #ff00cc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientMove 5s infinite linear;
+  text-shadow: 0 0 25px rgba(255, 0, 200, 0.5);
+}
+
+/* Sub text fade-in */
+.animate-sub {
+  font-size: 1.4rem;
+  margin-top: 15px;
+  opacity: 0;
+  animation: fadeIn 1.5s ease forwards;
+  animation-delay: 1.8s;
+}
+
+/* Button fade-in */
+.animate-btn {
+  opacity: 0;
+  animation: fadeInUp 1.5s ease forwards;
+  animation-delay: 2.5s;
+}
+
+/* Keyframes */
+@keyframes heroFadeIn {
+  from { opacity: 0; transform: translateY(50px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+
+/* Countdown */
+#countdown {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 25px;
+}
+#countdown div {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 10px 15px;
+  border-radius: 10px;
+  backdrop-filter: blur(5px);
+}
+#countdown span {
+  font-size: 2rem;
+  color: #ff00cc;
+  display: block;
+}
+
+/* Section */
+section {
+  padding: 100px 60px;
+  text-align: center;
+}
+section h2 {
+  font-size: 2.8rem;
+  background: linear-gradient(45deg, #ff00cc, #ff8800);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 40px;
+}
+
+/* About */
+#about p {
+  max-width: 900px;
+  margin: 0 auto;
+  font-size: 1.1rem;
+  color: #ccc;
+}
+
+/* Event Cards */
+.event-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 30px;
+}
+
+.event-card {
+  width: 420px;
+  height: 600px;
+  perspective: 1000px;
+}
+
+.card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+
+.event-card:hover .card-inner {
+  transform: rotateY(180deg);
+}
+
+.card-front,
+.card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  overflow: hidden;
+  backface-visibility: hidden;
+  box-shadow: 0 8px 25px rgba(255,0,120,0.2);
+}
+
+.card-front {
+  background: #12001e;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card-front img {
+  width: 100%;
+  height: 70%;
+  object-fit: cover;
+}
+
+.card-front h3 {
+  margin-top: 15px;
+  color: #ff00cc;
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+.card-back {
+  background: linear-gradient(135deg, #ff00cc, #ff8800);
+  color: #fff;
+  transform: rotateY(180deg);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  text-align: center;
+}
+
+
+/* Gallery */
+.gallery-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+.gallery-img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 15px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(255, 0, 150, 0.3);
+}
+.gallery-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 30px rgba(255, 136, 0, 0.8);
+}
+
+/* Schedule */
+.timeline-item {
+  background: rgba(255,255,255,0.08);
+  padding: 25px 40px;
+  border-radius: 15px;
+  width: 80%;
+  max-width: 700px;
+  margin: 0 auto 30px;
+  box-shadow: 0 6px 20px rgba(255,0,120,0.2);
+}
+.timeline-item h3 {
+  color: #ff00cc;
+  margin-bottom: 10px;
+}
+
+/* Registration */
+#registration-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  max-width: 420px;
+  margin: 40px auto 0 auto;
+  background: rgba(255,255,255,0.1);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(255,0,150,0.3);
+}
+#registration-form input,
+#registration-form select {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+}
+#registration-form button {
+  padding: 12px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #ff00cc, #ff8800);
+  color: #fff;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+#registration-form button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(255,136,0,0.8);
+}
+
+/* Footer */
+footer {
+  background: rgba(20,0,40,0.9);
+  color: #ccc;
+  text-align: center;
+  padding: 25px 0;
+  box-shadow: 0 -2px 10px rgba(255,0,120,0.3);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  nav ul { display: none; }
+  nav .hamburger { display: block; }
+  .event-cards { flex-direction: column; align-items: center; }
+  section { padding: 70px 25px; }
+}
+/* === Gallery Infinite Slider === */
+.gallery-slider {
+  position: relative;
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(255, 0, 150, 0.4);
+}
+
+.gallery-slider .slides {
+  display: flex;
+  width: calc(300px * 20); /* adjust width based on image count */
+  animation: scrollGallery 60s linear infinite;
+}
+
+.gallery-slider img {
+  width: 300px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin: 0 10px;
+  transition: transform 0.3s ease;
+}
+
+.gallery-slider img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(255, 136, 0, 0.7);
+}
+
+/* Animation */
+@keyframes scrollGallery {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+/* ===============================
+   HERO TYPEWRITER + GLOW EFFECT
+   =============================== */
+
+.hero h1 {
+  color: #fff;
+  font-size: 4rem;
+  letter-spacing: 2px;
+  overflow: hidden;
+  border-right: 3px solid #fff;
+  white-space: nowrap;
+  width: 0;
+  animation: typing 3s steps(30, end) forwards;
+}
+
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+/* Glowing pulse animation */
+.glow {
+  animation: glowPulse 2s ease-in-out infinite alternate;
+}
+@keyframes glowPulse {
+  0% { text-shadow: 0 0 5px #0ff, 0 0 10px #0ff; }
+  100% { text-shadow: 0 0 20px #0ff, 0 0 40px #00ffff; }
+}
+
+/* Fade-in effects for subtitle & button */
+.hero p, 
+.hero .btn {
+  opacity: 0;
+  transition: all 1s ease;
+}
+
+.fadeInUp {
+  opacity: 1 !important;
+  transform: translateY(0);
+  transition: all 1.2s ease;
+}
+
+/* Smooth section reveal on scroll */
+section {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 1s ease;
+}
+section.show-section {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Confetti animation (on registration success) */
+.confetti {
+  position: fixed;
+  top: 0;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  z-index: 9999;
+  animation: fall linear forwards;
+}
+@keyframes fall {
+  to {
+    transform: translateY(100vh) rotate(720deg);
+  }
+}
+/* === ENTRY ANIMATION === */
+#entry-animation {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  overflow: hidden;
+  animation: fadeOutOverlay 1s ease forwards;
+  animation-delay: 3s;
+}
+
+.entry-content {
+  text-align: center;
+  animation: zoomFade 2.5s ease forwards;
+}
+
+.entry-logo {
+  font-size: 4rem;
+  font-weight: 700;
+  background: linear-gradient(45deg, #ff00cc, #ff8800);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 30px rgba(255, 0, 150, 0.6);
+  opacity: 0;
+  animation: logoFade 2.5s ease forwards;
+}
+
+/* Animation keyframes */
+@keyframes logoFade {
+  0% {
+    transform: scale(0.8);
+    opacity: 0;
+    filter: blur(8px);
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 1;
+    filter: blur(0);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes zoomFade {
+  0% { opacity: 0; transform: scale(0.8); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes fadeOutOverlay {
+  to { opacity: 0; visibility: hidden; }
+}
+/* === Futuristic Cursor === */
+.cursor-dot,
+.cursor-outline {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10000;
+}
+
+.cursor-dot {
+  width: 8px;
+  height: 8px;
+  background: #00ffff;
+  box-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff;
+  transition: transform 0.1s ease;
+}
+
+.cursor-outline {
+  width: 30px;
+  height: 30px;
+  border: 2px solid rgba(0, 255, 255, 0.6);
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.4);
+  transition: transform 0.15s ease, width 0.2s ease, height 0.2s ease;
+}
+
+body {
+  cursor: none; /* hide default cursor */
+}
+
+/* Hover effect on clickable elements */
+a:hover ~ .cursor-outline,
+button:hover ~ .cursor-outline {
+  width: 45px;
+  height: 45px;
+  border-color: #ff00ff;
+  box-shadow: 0 0 30px #ff00ff;
+}
+/* === Futuristic Neon Cursor (Youthopia Edition) === */
+body {
+  cursor: none !important;
+}
+
+/* Core Cursor */
+.cursor-dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #00ffff, #0077ff);
+  box-shadow: 0 0 10px #00ffff, 0 0 25px #0077ff;
+  pointer-events: none;
+  z-index: 10000;
+  transition: transform 0.1s ease;
+}
+
+/* Outer Ring */
+.cursor-outline {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  border: 2px solid rgba(0, 255, 255, 0.6);
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.4), 0 0 60px rgba(0, 255, 255, 0.2);
+  pointer-events: none;
+  z-index: 9999;
+  transition:
+    width 0.2s ease,
+    height 0.2s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* Hover Effect */
+a:hover ~ .cursor-outline,
+button:hover ~ .cursor-outline,
+.event-card:hover ~ .cursor-outline {
+  border-color: #ff00ff;
+  box-shadow: 0 0 30px #ff00ff, 0 0 60px #ff00ff;
+}
+
+/* Plasma Particles */
+.plasma-particle {
+  position: fixed;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9998;
+  filter: blur(1px);
+  mix-blend-mode: screen;
+}
+/* =========================
+   Fireworks Canvas Styling 🎆
+========================= */
+.fireworks {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none; /* allows clicks through */
+  z-index: 9999;
+}
+

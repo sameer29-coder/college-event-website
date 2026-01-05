@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Youthopia 2025 - DIT University</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body> <!-- Entry Animation Overlay -->
+  <div id="entry-animation">
+    <div class="entry-content">
+      <h1 class="entry-logo">Youthopia 2025</h1>
+    </div>
+  </div> <!-- Navbar -->
+  <nav id="navbar">
+    <div class="logo">Youthopia 2025</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#events">Events</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#schedule">Schedule</a></li>
+      <li><a href="#register">Register</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger">&#9776;</div>
+  </nav> <!-- Hero Section -->
+  <section id="hero"> <video autoplay muted loop playsinline id="hero-video">
+      <source src="images/hero.mp4" type="video/mp4">
+    </video>
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1 id="title" class="animate-text">Youthopia 2025</h1>
+      <p class="animate-sub">Unleash the Energy • Discover the Vibe</p> <a href="#events"
+        class="btn animate-btn">Explore Events</a>
+    </div>
+  </section> <!-- About Section -->
+  <section id="about">
+    <h2>About Youthopia</h2>
+    <p>Youthopia is DIT University’s grand annual Techno-Cultural festival, bringing together students from all over to
+      showcase talent, innovation, and creativity. Join us for workshops, competitions, and unforgettable performances!
+    </p>
+  </section> <!-- Events Section --> <!-- Events Section -->
+  <section id="events">
+    <h2>Events</h2>
+    <div class="event-filter"> <button data-filter="all" class="active">All</button> <button
+        data-filter="tech">Tech</button> <button data-filter="cultural">Cultural</button> <button
+        data-filter="auto">Doon Auto Show</button> </div>
+    <div class="event-cards"> <!-- Tech Event -->
+      <div class="event-card tech">
+        <div class="card-inner">
+          <div class="card-front"> <img src="images/techathon.png" alt="Techathon">
+            <h3>Techathon</h3>
+          </div>
+          <div class="card-back">
+            <p>Showcase your coding and tech skills in our hackathon challenge.</p>
+          </div>
+        </div>
+      </div> <!-- Cultural Event -->
+      <div class="event-card cultural">
+        <div class="card-inner">
+          <div class="card-front"> <img src="images/culturalnight.png" alt="Cultural Night">
+            <h3>Cultural Night</h3>
+          </div>
+          <div class="card-back">
+            <p>Dance, music, and drama performances by talented students.</p>
+          </div>
+        </div>
+      </div> <!-- Doon Auto Show Event -->
+      <div class="event-card auto">
+        <div class="card-inner">
+          <div class="card-front"> <img src="images/doon-auto-show.png" alt="Doon Auto Show">
+            <h3>Doon Auto Show</h3>
+          </div>
+          <div class="card-back">
+            <p>Witness stunning automobiles and innovative car displays at Doon Auto Show 2025.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section> <!-- Gallery Section -->
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery-slider">
+      <div class="slides"> <img src="images/event1.png" alt="Event 1"> <img src="images/event2.png" alt="Event 2"> <img
+          src="images/event3.png" alt="Event 3"> <img src="images/event4.png" alt="Event 4">
+        <!-- Add your 10 new images below --> <img src="images/gallery1.png" alt="Gallery 1"> <img
+          src="images/gallery2.png" alt="Gallery 2"> <img src="images/gallery3.png" alt="Gallery 3"> <img
+          src="images/gallery4.png" alt="Gallery 4"> <img src="images/gallery5.png" alt="Gallery 5"> <img
+          src="images/gallery6.png" alt="Gallery 6"> <img src="images/gallery7.png" alt="Gallery 7"> <img
+          src="images/gallery8.png" alt="Gallery 8"> <img src="images/gallery9.png" alt="Gallery 9"> <img
+          src="images/gallery10.png" alt="Gallery 10"> </div>
+    </div>
+  </section> <!-- Schedule Section -->
+  <section id="schedule">
+    <h2>Schedule</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <h3>Day 1</h3>
+        <p>Opening Ceremony & Techathon Kickoff</p>
+      </div>
+      <div class="timeline-item">
+        <h3>Day 2</h3>
+        <p>Workshops & Cultural Night</p>
+      </div>
+      <div class="timeline-item">
+        <h3>Day 3</h3>
+        <p>Competitions & Closing Ceremony</p>
+      </div>
+    </div>
+  </section> <!-- Registration Section -->
+  <section id="register">
+    <h2>Register Now</h2>
+    <form id="registration-form"> <input type="text" placeholder="Full Name" required> <input type="email"
+        placeholder="Email" required> <input type="tel" placeholder="Contact Number" required> <select required>
+        <option value="">Select Event</option>
+        <option value="techathon">Techathon</option>
+        <option value="cultural">Cultural Night</option>
+        <option value="workshops">Workshops</option>
+      </select> <button type="submit">Submit</button> </form>
+  </section> <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Youthopia - DIT University. All Rights Reserved by SAMEER .</p>
+  </footer> <!-- Lightbox Modal for Gallery -->
+  <div id="lightbox" class="lightbox"> <span class="close">&times;</span> <img class="lightbox-img" src="" alt="">
+  </div>
+  <!-- Futuristic Cursor Layer -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-outline"></div>
+  <script src="script.js"></script>
+</body>
+
+</html>
